@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="home" type="id" icon ="R.drawable.bottom_btn1"/>
+    <item name="board" type="id" icon ="R.drawable.bottom_btn2"/>
+    <item name="favorites" type="id" icon ="R.drawable.bottom_btn3"/>
+    <item name="profile" type="id" icon ="R.drawable.bottom_btn4"/>
+</resources>
